@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Dashboard</h1>
+
+<p>Welcome to Mental Wellness Platform</p>
+<a href="mood.html">
+<button>Open Mood Tracker</button>
+</a>
+
+<button onclick="logout()">Logout</button>
+
+<script>
+
+function logout(){
+
+localStorage.removeItem("token");
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+</html>
